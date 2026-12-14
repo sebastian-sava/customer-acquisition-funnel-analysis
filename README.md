@@ -95,7 +95,7 @@ customer-acquisition-funnel-analysis/
 ├── analysis/
 │   └── funnel_analysis.ipynb
 ├── data/
-│   ├── marketing_performance_case.xlsx
+│   ├── customer_funnel_data.xlsx
 │   └── README.md
 ├── visuals/
 │   ├── leads_vs_bookings.png

@@ -1,6 +1,6 @@
 # Data
 
-`marketing_performance_case.xlsx` is the synthetic workbook used for this portfolio analysis.
+`customer_funnel_data.xlsx` is the synthetic workbook used for this portfolio analysis.
 
 It was supplied as part of a recruitment analytics exercise and was described as synthetic. It should not be interpreted as real customer, employee, acquisition-cost or company-performance data.
 
